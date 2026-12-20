@@ -103,7 +103,7 @@ Outside of software engineering, I am interested in business administration, pro
 
 <p align="center">
   <a href="https://github.com/TaiChi112">
-    <img src="https://github-readme-mwendwa.vercel.app/api/top-langs/?username=TaiChi112&layout=compact&count_private=true&theme=dark&title_color=00b3ff&langs_count=20&hide=Jupyter%20Notebook,MDX,HTML,CSS,Dockerfile,Makefile,Batchfile,SCSS,Go%20Template&cache_seconds=1800" alt="Most Used Languages" />
+    <img src="https://github-readme-mwendwa.vercel.app/api/top-langs/?username=TaiChi112&layout=compact&count_private=true&theme=dark&title_color=00b3ff&langs_count=20&hide=Jupyter%20Notebook,MDX,HTML,CSS,JavaScript,SCSS,Go%20Template&cache_seconds=1800" alt="Most Used Languages" />
   </a>
 </p>
 
